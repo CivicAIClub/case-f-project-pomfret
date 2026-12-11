@@ -2,6 +2,13 @@
 
 This project helps Mr. Litowitz choose which projects run, then proposes student placements with visible reasons and problems for review. The public repository and browser demo use invented students, and Mr. Litowitz decides any changes to the proposed groups.
 
+## Status (as of December 11, 2026)
+
+- **Shipped:** delivered to Mr. Litowitz in October 2026 as proposed groups (#8, Oct 31), after five rounds of fixes and layout work (#2 to #6, Oct 28 and 29).
+- **Open:** no open pull requests. The Google Sheets practice trial has not been verified in a school account.
+- **Next:** delivered and open for revisions. Mr. Litowitz makes any changes to the groups himself.
+- **Waiting on:** no one right now.
+
 ## How we work
 
 - This is a standalone project repository. Paths start at its root. The old `Civic-AI-Github-Repository` monorepo is archived; do not edit it or use old `projects/` paths.
