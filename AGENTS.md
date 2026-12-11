@@ -6,8 +6,8 @@ This project helps Mr. Litowitz choose which projects run, then proposes student
 
 - **Shipped:** delivered to Mr. Litowitz in October 2026 as proposed groups (#8, Oct 31), after five rounds of fixes and layout work (#2 to #6, Oct 28 and 29).
 - **Open:** no open pull requests. The Google Sheets practice trial has not been verified in a school account.
-- **Next:** nothing scheduled. Mr. Litowitz makes any changes to the groups himself.
-- **Waiting on:** no one. Not confirmed whether the tool will be reused for next year's sort.
+- **Next:** delivered and open for revisions. Mr. Litowitz makes any changes to the groups himself.
+- **Waiting on:** no one right now.
 
 ## How we work
 
